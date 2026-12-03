@@ -12,6 +12,16 @@ The cask is named `pulsar-monitor` because `pulsar` in Homebrew's main cask repo
 brew install --cask purelind/tap/pulsar-monitor
 ```
 
+## Already installed from pulsarmac.app?
+
+Homebrew won't replace an app it didn't install, so the install command stops with `It seems there is already an App at '/Applications/Pulsar.app'`. To have Homebrew manage the copy you already have, adopt it instead:
+
+```bash
+brew install --cask --adopt purelind/tap/pulsar-monitor
+```
+
+Your app is left exactly as it is, even if it is an older version: Pulsar updates itself, so the cask doesn't require the versions to match. Your settings and records in `~/Library` are not touched. From then on, `brew uninstall --cask pulsar-monitor` removes the app like any other cask.
+
 ## Upgrade
 
 Pulsar updates itself from its menu, so Homebrew skips it in a plain `brew upgrade`. To upgrade through Homebrew instead:
