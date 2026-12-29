@@ -1,6 +1,6 @@
 cask "pulsar-monitor" do
-  version "1.1.22,237"
-  sha256 "368e7b0e86fd0898ee8dd06bb7495f690c5fcc42e9be8776246b08e7e1b6e5e6"
+  version "1.1.23,240"
+  sha256 "7bd01cbd3c8829ca730d2e71f0c8e0593d870fac492e748beae031cdeba6e5a7"
 
   url "https://pulsarmac.app/downloads/Pulsar-#{version.csv.first}-#{version.csv.second}.zip"
   name "Pulsar"
